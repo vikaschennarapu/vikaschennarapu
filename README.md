@@ -2,7 +2,7 @@
 
 **Data Analyst | SQL · Python · Power BI · Excel | Bengaluru**
 
-I turn raw data into clear, decision-ready insights. I'm a 2026 B.Tech (CSE) graduate who has completed data analytics training programs (ScholarLogic, TooClarity), and I'm open to entry-level Data Analyst roles in Bengaluru.
+I turn raw data into clear, decision-ready insights. I'm a 2026 B.Tech (CSE) graduate trained in data analytics through programs at ScholarLogic and TooClarity, and I'm open to entry-level Data Analyst roles in Bengaluru.
 
 ## Skills
 - **SQL (MySQL):** joins, CTEs, window functions, aggregations
