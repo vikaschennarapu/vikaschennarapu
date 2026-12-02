@@ -20,5 +20,6 @@ I turn raw data into clear, decision-ready insights. I'm currently a Data Analys
 | [BMW Sales Dashboard](https://github.com/vikaschennarapu/BMW-DASHBOARD) | YoY sales, pricing, model and regional trends | Power BI |
 
 ## Contact
+- LinkedIn: [vikas-chennarapu25](https://www.linkedin.com/in/vikas-chennarapu25)
 - Email: vikaschennarapu@gmail.com
 - Location: Bengaluru, Karnataka
