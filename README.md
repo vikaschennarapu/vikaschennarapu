@@ -1,11 +1,11 @@
 # Hi, I'm Vikas Chennarapu
 
-**Data Analyst | SQL · Python · Power BI · Excel | Bengaluru**
+**Data Analyst | SQL · Python · Power BI · Tableau · Excel | Bengaluru**
 
 I turn raw data into clear, decision-ready insights. I'm a 2026 B.Tech (CSE) graduate trained in data analytics through programs at ScholarLogic and TooClarity, and I'm open to entry-level Data Analyst roles in Bengaluru.
 
 ## Skills
-- **SQL (MySQL):** joins, CTEs, window functions, aggregations
+- **SQL (MySQL, PostgreSQL):** joins, CTEs, window functions, aggregations
 - **Python:** Pandas, NumPy, Matplotlib, Seaborn, Jupyter
 - **BI & Reporting:** Power BI (DAX, Power Query, data modeling), Excel (Pivot Tables, XLOOKUP)
 - **Also:** FastAPI, React, Docker, Git
